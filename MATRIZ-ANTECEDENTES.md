@@ -15,7 +15,7 @@ Fuente única: currículum vitae de Juan Carlos Alvear Sepúlveda, versión del 
 | 1993 – 1995 | Asesor de Abastecimiento y Servicios Generales | Hospital Clínico Herminda Martín | — |
 
 ## Formación
-5 títulos y grados (1992–2019), 5 diplomados (2005–2026), 27 cursos y seminarios (2015–2026) y docencia (UCSC 2011–2014; IP Diego Portales 2009–2010; relatorías en compras públicas).
+5 títulos y grados (1992–2019), 5 diplomados (2005–2026), 28 cursos y seminarios (2015–2026) y docencia (UCSC 2011–2014; IP Diego Portales 2009–2010; relatorías en compras públicas).
 
 ## Áreas de conocimiento (cada una vinculada a cargos y formación)
 Abastecimiento y contratación pública · Administración de contratos · Control interno y control de gestión · Recursos físicos y financieros · Proyectos de inversión · Transparencia, probidad e integridad · Gestión de servicios de salud · Planificación estratégica, liderazgo y mejora continua.

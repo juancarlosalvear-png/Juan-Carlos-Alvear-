@@ -14,6 +14,7 @@
     { "titulo": "Diplomado en Gestión de Abastecimiento", "institucion": "Universidad de Chile, Departamento de Ingeniería Industrial, Facultad de Ciencias Físicas y Matemáticas", "anio": "2005", "ciudad": "Concepción" }
   ],
   "cursos": [
+    { "nombre": "Introducción a la Gestión del Cambio en la Era Digital", "institucion": "Universidad de Chile", "periodo": "28/10/2026 – 28/11/2026", "horas": 20, "anio": 2026 },
     { "nombre": "Introducción a Modelos de Seguimiento y Control Organizacional", "institucion": "Universidad de Chile", "periodo": "28/08/2026 – 28/09/2026", "horas": 20, "anio": 2026 },
     { "nombre": "Power BI Essentials", "institucion": "Universidad de Chile", "periodo": "01/09/2026 – 14/09/2026", "horas": 24, "anio": 2026 },
     { "nombre": "Certificación de Competencias en Compras Públicas Nivel Avanzado 2026", "institucion": "Dirección ChileCompra", "periodo": "25/08/2026", "horas": 4, "anio": 2026 },
