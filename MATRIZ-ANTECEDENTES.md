@@ -15,7 +15,7 @@ Fuente única: currículum vitae de Juan Carlos Alvear Sepúlveda, versión del 
 | 1993 – 1995 | Asesor de Abastecimiento y Servicios Generales | Hospital Clínico Herminda Martín | — |
 
 ## Formación
-5 títulos y grados (1992–2019), 5 diplomados (2005–2026, uno en desarrollo), 27 cursos y seminarios (2015–2026) y docencia (UCSC 2011–2014; IP Diego Portales 2009–2010; relatorías en compras públicas).
+5 títulos y grados (1992–2019), 5 diplomados (2005–2026), 27 cursos y seminarios (2015–2026) y docencia (UCSC 2011–2014; IP Diego Portales 2009–2010; relatorías en compras públicas).
 
 ## Áreas de conocimiento (cada una vinculada a cargos y formación)
 Abastecimiento y contratación pública · Administración de contratos · Control interno y control de gestión · Recursos físicos y financieros · Proyectos de inversión · Transparencia, probidad e integridad · Gestión de servicios de salud · Planificación estratégica, liderazgo y mejora continua.
@@ -31,7 +31,7 @@ Solo se consignan los resultados que el CV declara. Los demás proyectos dejan e
 
 ## Antecedentes que requieren confirmación
 1. Docencia: el CV dice «Universidad Católica de la Santísima». En el sitio se usó «Universidad Católica de la Santísima Concepción».
-2. El diplomado de la U. de Chile figura como «Principio de Planificación, Control y Gestión». Se mantuvo el texto literal.
+2. El diplomado de la U. de Chile (2026, concluido) figura con su denominación oficial: «Principios de la Planificación, Control y Gestión».
 3. Cursos sin institución indicada en el CV: Actualización en Ley de Transparencia (2025), Certificación Compras Públicas (2024), Gestión de la Red Pública de Salud (2023), Fortalecimiento de Habilidades de Liderazgo (2016) y Actualización Compras Públicas (2015).
 4. El perfil del CV indica «más de 30 años de experiencia en el Servicio de Salud Ñuble», contados desde 1993, cuando trabajaba en el Hospital Clínico Herminda Martín. Se mantuvo esa formulación.
 
